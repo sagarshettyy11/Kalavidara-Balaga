@@ -1,0 +1,2 @@
+-keep class com.kalavidarabalaga.** { *; }
+-keepattributes *Annotation*

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalavidara Balaga</string>
+    <string name="app_tagline">Folk Artist Employment Platform</string>
+    <string name="onboarding_title_1">Discover Folk Artists</string>
+    <string name="onboarding_desc_1">Connect with authentic Karnataka folk performers — Dollu Kunitha, Pooja Kunitha, Yakshagana &amp; more.</string>
+    <string name="onboarding_title_2">Build Your Profile</string>
+    <string name="onboarding_desc_2">Create a professional performance profile with portfolio, pricing, and service area.</string>
+    <string name="onboarding_title_3">Book &amp; Collaborate</string>
+    <string name="onboarding_desc_3">Find artists for your events or get bookings year-round — beyond just the wedding season.</string>
+</resources>
